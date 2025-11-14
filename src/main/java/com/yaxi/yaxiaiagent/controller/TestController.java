@@ -15,7 +15,6 @@ import org.springframework.web.bind.annotation.RestController;
 @RequiredArgsConstructor
 @Tag(name = "测试文档")
 public class TestController {
-
     @GetMapping
     @Operation(summary = "测试接口")
     @Parameter(name = "msg", description = "信息", in = ParameterIn.QUERY)
